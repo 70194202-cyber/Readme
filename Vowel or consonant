@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+int main() {
+char ch;
+cout << "Enter an alphabet: ";
+cin >> ch;
+if (ch ==
+ch ==
+'a' || ch ==
+'e' || ch ==
+'A' || ch ==
+'E' || ch ==
+cout << ch << " is a Vowel" << endl;
+'i' || ch ==
+'I' || ch ==
+else
+cout << ch << " is a Consonant" << endl;
+return 0;
+'o' || ch ==
+'O' || ch ==
+'u' ||
+'U')
+}
