@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+int main() {
+int n, a = 0, b = 1, c, i = 1;
+cout << "How many terms: ";
+cin >> n;
+do {
+cout << a << " ";
+c = a + b;
+a = b;
+b = c;
+i++;
+} while (i <= n);
+cout << endl;
+return 0;
+}
