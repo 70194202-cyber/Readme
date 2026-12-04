@@ -1,0 +1,44 @@
+#include <iostream>
+using namespace std;
+int main() {
+int arr[5], key;
+bool found = false;
+cout << "Enter 5 numbers: ";
+for (int i = 0; i < 5; i++)
+cin >> arr[i];
+cout << "Enter number to search: ";
+cin >> key;
+for (int i = 0; i < 5; i++) {
+if (arr[i] == key) {
+cout << "Found at position " << i + 1 << endl;
+found = true;
+break;
+}
+}
+if (!found)
+return 0;
+cout << "Number not found" << endl;
+}
+Program 3: Sort array in ascending order
+#include <iostream>
+using namespace std;
+int main() {
+int arr[5];
+cout << "Enter 5 numbers: ";
+for (int i = 0; i < 5; i++)
+cin >> arr[i];
+for (int i = 0; i < 4; i++) {
+for (int j = 0; j < 4 - i; j++) {
+if (arr[j] > arr[j + 1]) {
+int temp = arr[j];
+arr[j] = arr[j + 1];
+arr[j + 1] = temp;
+}
+}
+}
+cout << "Sorted array: ";
+for (int i = 0; i < 5; i++)
+cout << arr[i] << " ";
+cout << endl;
+return 0;
+}
